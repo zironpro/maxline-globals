@@ -2,6 +2,12 @@
 // See: https://next-intl.dev/docs/workflows/typescript#messages-arguments
 
 declare const messages: {
+	"uaeNationalDay": {
+		"badge": "Eid Al Etihad",
+		"title": "Happy UAE National Day",
+		"subtitle": "Celebrating the Spirit of the Union & Progress",
+		"dismiss": "Dismiss banner"
+	},
 	"banner": {
 		"title": " Maxline Global Logistics at Automechanika Dubai 2025",
 		"buttonText": "Learn more",
