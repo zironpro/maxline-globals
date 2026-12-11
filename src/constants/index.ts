@@ -387,6 +387,26 @@ export const LOCATIONS = [
 		link: "",
 		image: "/images/ksa.webp",
 	},
+	{
+		title: "Maxline China - Office",
+		address:
+			"Unit 409, Block A1, Jinrong Avenue, Ningxi Street, Zengcheng District, Guangzhou City, Guangdong Province",
+		phone: "+86 (20) 3223 8034",
+		mobile: "+86 1904289 2737",
+		email: "reception@maxlineglobal.com",
+		link: "https://www.google.com/maps/search/?api=1&query=Unit+409%2C+Block+A1%2C+Jinrong+Avenue%2C+Ningxi+Street%2C+Zengcheng+District%2C+Guangzhou+City%2C+Guangdong+Province",
+		image: "/images/china-office.webp",
+	},
+	{
+		title: "Maxline China - Warehouse",
+		address:
+			"Units 119–123, Building 6, Zhongke Smart Industry Park, 25 Shangnan Road, Dayuan Subdistrict, Baiyun District, Guangzhou, Guangdong Province",
+		phone: "+86 (20) 3223 8034",
+		mobile: "+86 1904289 2737",
+		email: "reception@maxlineglobal.com",
+		link: "https://www.google.com/maps/search/?api=1&query=Units+119-123%2C+Building+6%2C+Zhongke+Smart+Industry+Park%2C+25+Shangnan+Road%2C+Dayuan+Subdistrict%2C+Baiyun+District%2C+Guangzhou%2C+Guangdong+Province",
+		image: "/images/china-warehouse.webp",
+	},
 ];
 
 export type FooterKey =

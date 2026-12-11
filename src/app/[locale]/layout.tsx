@@ -9,7 +9,6 @@ import { setRequestLocale } from "next-intl/server";
 import BreakpointIndicator from "@/components/breakpoint-indicator";
 import { Footer } from "@/components/layout/footer";
 import { Navbar } from "@/components/layout/navbar";
-import UaeNationalDayBanner from "@/components/layout/uae-national-day-banner";
 import Providers from "@/components/providers";
 import { Toaster } from "@/components/ui/sonner";
 
@@ -163,7 +162,7 @@ export default async function RootLayout({
 				</noscript>
 				<NextIntlClientProvider locale={locale} messages={messages}>
 					<Providers>
-						<UaeNationalDayBanner />
+						{/* <AnnouncementBanner /> */}
 						<Navbar />
 						{children}
 						<Toaster />

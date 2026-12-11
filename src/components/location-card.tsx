@@ -8,9 +8,9 @@ import { Button } from "@/components/ui/custom-button";
 export interface LocationItem {
 	title: string;
 	address: string;
-	phone: string;
-	mobile: string;
-	email: string;
+	phone?: string;
+	mobile?: string;
+	email?: string;
 	link: string;
 	image: string;
 	slug?: string;
@@ -33,7 +33,7 @@ export function LocationCard({ labels, location: loc }: LocationCardProps) {
 		<li className={"group flex flex-col overflow-hidden rounded-2xl bg-white"}>
 			<div className={"relative aspect-video shrink-0 overflow-hidden"}>
 				<Image
-					alt=""
+					alt={loc.title}
 					className="object-cover transition-transform duration-500 group-hover:scale-125"
 					fill
 					src={loc.image}
@@ -68,26 +68,34 @@ export function LocationCard({ labels, location: loc }: LocationCardProps) {
 							<StaggeredText text={loc.address} />
 						</h4>
 					)}
-					<ul className="mb-4 divide-y divide-primary/10 text-muted-foreground">
-						<li className="py-1" dir="ltr">
-							<StaggeredText
-								delay={0.1}
-								text={`${labels.phoneLabel}: ${loc.phone}`}
-							/>
-						</li>
-						<li className="py-1" dir="ltr">
-							<StaggeredText
-								delay={0.1}
-								text={`${labels.mobileLabel}: ${loc.mobile}`}
-							/>
-						</li>
-						<li className="py-1">
-							<StaggeredText
-								delay={0.1}
-								text={`${labels.emailLabel}: ${loc.email}`}
-							/>
-						</li>
-					</ul>
+					{(loc.phone || loc.mobile || loc.email) && (
+						<ul className="mb-4 divide-y divide-primary/10 text-muted-foreground">
+							{loc.phone && (
+								<li className="py-1" dir="ltr">
+									<StaggeredText
+										delay={0.1}
+										text={`${labels.phoneLabel}: ${loc.phone}`}
+									/>
+								</li>
+							)}
+							{loc.mobile && (
+								<li className="py-1" dir="ltr">
+									<StaggeredText
+										delay={0.1}
+										text={`${labels.mobileLabel}: ${loc.mobile}`}
+									/>
+								</li>
+							)}
+							{loc.email && (
+								<li className="py-1">
+									<StaggeredText
+										delay={0.1}
+										text={`${labels.emailLabel}: ${loc.email}`}
+									/>
+								</li>
+							)}
+						</ul>
+					)}
 				</div>
 				<Button className="w-full" href={loc.link} label={labels.viewInMap} />
 			</div>
